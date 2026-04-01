@@ -1,23 +1,23 @@
 class Sqrust < Formula
-  desc "Fast SQL linter written in Rust — 300 rules, single binary, no Python required"
+  desc "Fast SQL linter written in Rust — single binary, no Python required"
   homepage "https://github.com/nafistiham/SQRust"
-  version "0.1.1"
+  version "0.1.3"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/nafistiham/SQRust/releases/download/v0.1.1/sqrust-aarch64-apple-darwin.tar.gz"
-      sha256 "aab76c91b5dfb75d285053b424891695541947bdf70a40d64bc610f8f9bea37c"
+      url "https://github.com/nafistiham/SQRust/releases/download/v0.1.3/sqrust-aarch64-apple-darwin.tar.gz"
+      sha256 "dc9269b076aace920362b87f4d88538d882fd17c77a08c0ae242a354a4399907"
     else
-      url "https://github.com/nafistiham/SQRust/releases/download/v0.1.1/sqrust-x86_64-apple-darwin.tar.gz"
-      sha256 "e3827ea8399fff8efb5e3cbbd92dac2b41d485f9b6c450bfceb1013eab7a1bcd"
+      url "https://github.com/nafistiham/SQRust/releases/download/v0.1.3/sqrust-x86_64-apple-darwin.tar.gz"
+      sha256 "327a39cd36c931230801f56069111e72e454934e1198c56d7686ebfb43d2575e"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel?
-      url "https://github.com/nafistiham/SQRust/releases/download/v0.1.1/sqrust-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "ad247218b95e56441c1be239e7282670a26072d4c37c576eb0fc417d6eaa2ad3"
+      url "https://github.com/nafistiham/SQRust/releases/download/v0.1.3/sqrust-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "2f83fe0d34473abe5be960e1f63f3408871b816d46814f3d69d7c642ff4a4d7c"
     end
   end
 
